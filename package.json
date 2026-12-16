@@ -70,6 +70,12 @@
     "@electron/get": {
       "undici": "7.30.2"
     },
+    "app-builder-lib": {
+      "semver@7": "7.8.6"
+    },
+    "electron-updater": {
+      "semver": "7.8.6"
+    },
     "jsdom": {
       "undici": "7.30.2"
     }
